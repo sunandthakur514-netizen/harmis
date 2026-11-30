@@ -61,16 +61,17 @@
       "mythology"
     ],
     "2026-11-30": [
-      "moral"
+      "moral",
+      "mythology"
     ]
   },
   "mythology": {
-    "index": 2,
+    "index": 3,
     "episodes": {
       "krishna": 2,
       "ganesha": 2,
       "hanuman": 0,
-      "ramayana": 3,
+      "ramayana": 0,
       "mahabharata": 1,
       "shiva_parvati": 1,
       "prahlad": 1,
@@ -79,6 +80,6 @@
       "nachiketa": 0,
       "sudama": 0
     },
-    "last": "hanuman"
+    "last": "ramayana"
   }
 }
