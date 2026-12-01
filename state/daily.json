@@ -22,13 +22,6 @@
     ]
   },
   "short_themes": {
-    "2026-11-25": [
-      "mythology",
-      "mythology",
-      "mythology",
-      "mythology",
-      "mythology"
-    ],
     "2026-11-26": [
       "fairy_tale",
       "mythology",
@@ -63,23 +56,26 @@
       "kids_comedy",
       "mythology",
       "kids_comedy"
+    ],
+    "2026-12-02": [
+      "mythology"
     ]
   },
   "mythology": {
-    "index": 4,
+    "index": 5,
     "episodes": {
       "krishna": 2,
       "ganesha": 2,
       "hanuman": 0,
       "ramayana": 0,
       "mahabharata": 2,
-      "shiva_parvati": 1,
+      "shiva_parvati": 2,
       "prahlad": 1,
       "dhruv": 0,
       "shravan": 0,
       "nachiketa": 0,
       "sudama": 0
     },
-    "last": "mahabharata"
+    "last": "shiva_parvati"
   }
 }
