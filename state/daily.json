@@ -60,11 +60,12 @@
     "2026-12-02": [
       "mythology",
       "mythology",
+      "mythology",
       "mythology"
     ]
   },
   "mythology": {
-    "index": 7,
+    "index": 8,
     "episodes": {
       "krishna": 2,
       "ganesha": 2,
@@ -78,6 +79,6 @@
       "nachiketa": 0,
       "sudama": 0
     },
-    "last": "dhruv"
+    "last": "shravan"
   }
 }
