@@ -58,11 +58,12 @@
       "mythology"
     ],
     "2026-12-03": [
-      "fairy_tale"
+      "fairy_tale",
+      "mythology"
     ]
   },
   "mythology": {
-    "index": 9,
+    "index": 10,
     "episodes": {
       "krishna": 2,
       "ganesha": 2,
@@ -76,6 +77,6 @@
       "nachiketa": 0,
       "sudama": 0
     },
-    "last": "nachiketa"
+    "last": "sudama"
   }
 }
