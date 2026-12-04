@@ -22,12 +22,6 @@
     ]
   },
   "short_themes": {
-    "2026-11-27": [
-      "mystery",
-      "mythology",
-      "mystery",
-      "mythology"
-    ],
     "2026-11-28": [
       "science",
       "mythology",
@@ -61,6 +55,9 @@
       "fairy_tale",
       "mythology",
       "fairy_tale"
+    ],
+    "2026-12-04": [
+      "mystery"
     ]
   },
   "mythology": {
