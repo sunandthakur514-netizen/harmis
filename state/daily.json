@@ -58,15 +58,16 @@
     "2026-12-05": [
       "science",
       "mythology",
-      "science"
+      "science",
+      "mythology"
     ]
   },
   "mythology": {
-    "index": 1,
+    "index": 2,
     "episodes": {
       "krishna": 0,
       "ganesha": 0,
-      "hanuman": 0,
+      "hanuman": 1,
       "ramayana": 0,
       "mahabharata": 2,
       "shiva_parvati": 2,
@@ -76,6 +77,6 @@
       "nachiketa": 0,
       "sudama": 0
     },
-    "last": "ganesha"
+    "last": "hanuman"
   }
 }
