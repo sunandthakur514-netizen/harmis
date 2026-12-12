@@ -22,13 +22,6 @@
     ]
   },
   "short_themes": {
-    "2026-12-06": [
-      "rhyme",
-      "mythology",
-      "rhyme",
-      "mythology",
-      "rhyme"
-    ],
     "2026-12-07": [
       "moral",
       "mythology"
@@ -65,6 +58,9 @@
       "mythology",
       "science",
       "mythology"
+    ],
+    "2026-12-13": [
+      "rhyme"
     ]
   },
   "mythology": {
