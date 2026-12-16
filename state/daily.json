@@ -61,15 +61,16 @@
       "kids_comedy"
     ],
     "2026-12-16": [
+      "mythology",
       "mythology"
     ]
   },
   "mythology": {
-    "index": 1,
+    "index": 2,
     "episodes": {
       "krishna": 2,
       "ganesha": 2,
-      "hanuman": 0,
+      "hanuman": 1,
       "ramayana": 2,
       "mahabharata": 1,
       "shiva_parvati": 1,
@@ -79,6 +80,6 @@
       "nachiketa": 0,
       "sudama": 0
     },
-    "last": "ganesha"
+    "last": "hanuman"
   }
 }
