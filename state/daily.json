@@ -62,16 +62,17 @@
     ],
     "2026-12-16": [
       "mythology",
+      "mythology",
       "mythology"
     ]
   },
   "mythology": {
-    "index": 2,
+    "index": 3,
     "episodes": {
       "krishna": 2,
       "ganesha": 2,
       "hanuman": 1,
-      "ramayana": 2,
+      "ramayana": 3,
       "mahabharata": 1,
       "shiva_parvati": 1,
       "prahlad": 0,
@@ -80,6 +81,6 @@
       "nachiketa": 0,
       "sudama": 0
     },
-    "last": "hanuman"
+    "last": "ramayana"
   }
 }
