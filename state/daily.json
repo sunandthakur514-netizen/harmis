@@ -62,15 +62,16 @@
       "rhyme"
     ],
     "2026-12-21": [
-      "moral"
+      "moral",
+      "mythology"
     ]
   },
   "mythology": {
-    "index": 1,
+    "index": 2,
     "episodes": {
       "krishna": 0,
       "ganesha": 0,
-      "hanuman": 1,
+      "hanuman": 0,
       "ramayana": 3,
       "mahabharata": 2,
       "shiva_parvati": 2,
@@ -80,6 +81,6 @@
       "nachiketa": 0,
       "sudama": 0
     },
-    "last": "ganesha"
+    "last": "hanuman"
   }
 }
