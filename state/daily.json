@@ -22,15 +22,6 @@
     ]
   },
   "short_themes": {
-    "2026-12-17": [
-      "fairy_tale",
-      "mythology",
-      "fairy_tale",
-      "mythology",
-      "fairy_tale",
-      "fairy_tale",
-      "fairy_tale"
-    ],
     "2026-12-18": [
       "mystery",
       "mythology",
@@ -66,6 +57,9 @@
       "mythology",
       "mythology",
       "mythology"
+    ],
+    "2026-12-24": [
+      "fairy_tale"
     ]
   },
   "mythology": {
