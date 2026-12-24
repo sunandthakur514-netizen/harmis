@@ -61,13 +61,14 @@
     "2026-12-24": [
       "fairy_tale",
       "mythology",
-      "fairy_tale"
+      "fairy_tale",
+      "mythology"
     ]
   },
   "mythology": {
-    "index": 10,
+    "index": 0,
     "episodes": {
-      "krishna": 0,
+      "krishna": 1,
       "ganesha": 0,
       "hanuman": 0,
       "ramayana": 0,
@@ -79,6 +80,6 @@
       "nachiketa": 0,
       "sudama": 0
     },
-    "last": "sudama"
+    "last": "krishna"
   }
 }
