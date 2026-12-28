@@ -22,12 +22,6 @@
     ]
   },
   "short_themes": {
-    "2026-12-22": [
-      "kids_comedy",
-      "mythology",
-      "kids_comedy",
-      "mythology"
-    ],
     "2026-12-23": [
       "mythology",
       "mythology",
@@ -64,6 +58,9 @@
     "2026-12-28": [
       "moral",
       "mythology"
+    ],
+    "2026-12-29": [
+      "kids_comedy"
     ]
   },
   "mythology": {
