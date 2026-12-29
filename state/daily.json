@@ -22,13 +22,6 @@
     ]
   },
   "short_themes": {
-    "2026-12-23": [
-      "mythology",
-      "mythology",
-      "mythology",
-      "mythology",
-      "mythology"
-    ],
     "2026-12-24": [
       "fairy_tale",
       "mythology",
@@ -66,10 +59,13 @@
       "mythology",
       "kids_comedy",
       "kids_comedy"
+    ],
+    "2026-12-30": [
+      "mythology"
     ]
   },
   "mythology": {
-    "index": 8,
+    "index": 9,
     "episodes": {
       "krishna": 1,
       "ganesha": 1,
@@ -83,6 +79,6 @@
       "nachiketa": 0,
       "sudama": 0
     },
-    "last": "shravan"
+    "last": "nachiketa"
   }
 }
