@@ -63,11 +63,12 @@
     "2027-01-01": [
       "mystery",
       "mythology",
-      "mystery"
+      "mystery",
+      "mythology"
     ]
   },
   "mythology": {
-    "index": 5,
+    "index": 6,
     "episodes": {
       "krishna": 2,
       "ganesha": 2,
@@ -75,12 +76,12 @@
       "ramayana": 2,
       "mahabharata": 2,
       "shiva_parvati": 2,
-      "prahlad": 1,
+      "prahlad": 0,
       "dhruv": 0,
       "shravan": 0,
       "nachiketa": 0,
       "sudama": 0
     },
-    "last": "shiva_parvati"
+    "last": "prahlad"
   }
 }
